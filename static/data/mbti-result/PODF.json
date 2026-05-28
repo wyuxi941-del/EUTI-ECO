@@ -1,0 +1,30 @@
+{
+  "code": "PODF",
+  "name": "菌根型",
+  "image": "/static/images/PODF.JPG",
+  "quote": "我需要一个可以深度交流的人，然后我们一起变得更复杂",
+  "description": "沉稳处理，同时与特定人深度绑定。不是孤立的思考者，需要一个可以深度交流的伙伴，在关系中完成自己的成长和输出。",
+  "cpList": [
+    {
+      "code": "AGDF",
+      "name": "红树型",
+      "relation": "深度共生",
+      "desc": "你分解转化，它积累生长，形成完整物质循环",
+      "icon": "/static/images/AGDF.JPG"
+    },
+    {
+      "code": "PODI",
+      "name": "独菌型",
+      "relation": "同群对比",
+      "desc": "同样定向，一个独立，一个融合",
+      "icon": "/static/images/PODI.JPG"
+    },
+    {
+      "code": "AODF",
+      "name": "猎群型",
+      "relation": "互补关系",
+      "desc": "你提供深度，它提供方向，各取所需",
+      "icon": "/static/images/AODF.JPG"
+    }
+  ]
+}

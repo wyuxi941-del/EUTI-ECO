@@ -1,0 +1,30 @@
+{
+  "code": "AGDI",
+  "name": "竹子型",
+  "image": "/static/images/AGDI.JPG",
+  "quote": "我不是在等机会，我一直在长",
+  "description": "不需要外部刺激，自有节律。方向感很强但不张扬。输出稳定可预期，不会突然消失也不会突然爆发。独立完成，不需要掌声。",
+  "cpList": [
+    {
+      "code": "AGDF",
+      "name": "红树型",
+      "relation": "同群对比",
+      "desc": "同样积累，一个独立向上，一个融合扩展",
+      "icon": "/static/images/AGDF.JPG"
+    },
+    {
+      "code": "PODI",
+      "name": "独菌型",
+      "relation": "跨群共鸣",
+      "desc": "同样独立深沉，惺惺相惜",
+      "icon": "/static/images/PODI.JPG"
+    },
+    {
+      "code": "AODI",
+      "name": "猎鹰型",
+      "relation": "互补配合",
+      "desc": "你积累底气，它锁定出击，形成完整的蓄发节奏",
+      "icon": "/static/images/AODI.JPG"
+    }
+  ]
+}

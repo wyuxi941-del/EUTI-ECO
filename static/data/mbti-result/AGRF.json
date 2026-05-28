@@ -1,0 +1,30 @@
+{
+  "code": "AGRF",
+  "name": "草原型",
+  "image": "/static/images/AGRF.JPG",
+  "quote": "我不知道我帮了多少人，但我不介意继续",
+  "description": "包容、开放、稳定积累。不会把成果据为己有，自然地让周围的人从你这里获得支持。让别人觉得"有你在就安心"的存在。",
+  "cpList": [
+    {
+      "code": "AGRI",
+      "name": "苔藓型",
+      "relation": "同群互补",
+      "desc": "同样积累发散，一个独立，一个融合",
+      "icon": "/static/images/AGRI.JPG"
+    },
+    {
+      "code": "PORF",
+      "name": "菌网型",
+      "relation": "深层共生",
+      "desc": "你是地上的栖息地，它是地下的神经网络",
+      "icon": "/static/images/PORF.JPG"
+    },
+    {
+      "code": "PGRF",
+      "name": "大气型",
+      "relation": "包容关系",
+      "desc": "你生长在它之中，它滋养着你的每一片叶子",
+      "icon": "/static/images/AODI.JPG"
+    }
+  ]
+}

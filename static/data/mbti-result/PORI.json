@@ -1,0 +1,30 @@
+{
+  "code": "PORI",
+  "name": "腐木型",
+  "image": "/static/images/PORI.JPG",
+  "quote": "我什么都想了解，然后把它们慢慢变成我自己的东西",
+  "description": "好奇心驱动，广泛涉猎，主动摄取各类经验，慢慢内化为独特认知厚度。不走专精路线，走博而深——广泛接收，每一件都认真消化。",
+  "cpList": [
+    {
+      "code": "PORF",
+      "name": "菌网型",
+      "relation": "同群互补",
+      "desc": "同样发散，一个独行，一个联网",
+      "icon": "/static/images/PORF.JPG"
+    },
+    {
+      "code": "AORI",
+      "name": "蜂鸟型",
+      "relation": "跨群共振",
+      "desc": "同样广域，一个输出足迹，一个输出养分",
+      "icon": "/static/images/AORI.JPG"
+    },
+    {
+      "code": "PGRI",
+      "name": "土壤型",
+      "relation": "生态依存",
+      "desc": "你的分解输出最终成为它积累的来源",
+      "icon": "/static/images/PGRI.JPG"
+    }
+  ]
+}

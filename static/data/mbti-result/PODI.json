@@ -1,0 +1,30 @@
+{
+  "code": "PODI",
+  "name": "独菌型",
+  "image": "/static/images/PODI.JPG",
+  "quote": "我不是在发呆，我在分解一个问题",
+  "description": "沉稳，深度处理，方向专一，独立思考。喜欢把复杂的事情搞清楚，不是为了告诉别人，而是自己需要弄明白。",
+  "cpList": [
+    {
+      "code": "PODF",
+      "name": "菌根型",
+      "relation": "近亲对比",
+      "desc": "同为分解者，一个独行，一个共生",
+      "icon": "/static/images/PODF.JPG"
+    },
+    {
+      "code": "AODI",
+      "name": "猎鹰型",
+      "relation": "互补配合",
+      "desc": "你拆解复杂，它锁定目标，共同推进",
+      "icon": "/static/images/AODI.JPG"
+    },
+    {
+      "code": "PGDI",
+      "name": "冰川型",
+      "relation": "同频共鸣",
+      "desc": "同样独立深沉，彼此不打扰但相互理解",
+      "icon": "/static/images/PGDI.JPG"
+    }
+  ]
+}

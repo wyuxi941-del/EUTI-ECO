@@ -1,0 +1,30 @@
+{
+  "code": "PGRI",
+  "name": "土壤型",
+  "image": "/static/images/PGRI.JPG",
+  "quote": "我不知道我帮到了谁，但只要我在，就会有东西从我这里长出来",
+  "description": "默默积累，随机释放，不聚焦于单一目标，但是整个系统的底层支撑。不需要成为中心，只需要在那里，一切就能生长。",
+  "cpList": [
+    {
+      "code": "PGRF",
+      "name": "大气型",
+      "relation": "同群互补",
+      "desc": "一个在地下默默支撑，一个在空中无处不在",
+      "icon": "/static/images/PGRF.JPG"
+    },
+    {
+      "code": "AGRI",
+      "name": "苔藓型",
+      "relation": "生态依存",
+      "desc": "苔藓生长在你之上，你是它所有可能性的起点",
+      "icon": "/static/images/AGRI.JPG"
+    },
+    {
+      "code": "AODI",
+      "name": "猎鹰型",
+      "relation": "依存关系",
+      "desc": "猎鹰的高速行动以你的底层稳定为前提",
+      "icon": "/static/images/AODI.JPG"
+    }
+  ]
+}

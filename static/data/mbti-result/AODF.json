@@ -1,0 +1,30 @@
+{
+  "code": "AODF",
+  "name": "猎群型",
+  "image": "/static/images/AODF.JPG",
+  "quote": "方向我来定，但我需要你们也在",
+  "description": "行动力强且有感召力。目标感清晰，同时天然地把团队带入自己的节奏。不只是执行者，是能让别人也动起来的那个人。",
+  "cpList": [
+    {
+      "code": "AODI",
+      "name": "猎鹰型",
+      "relation": "同群张力",
+      "desc": "同向但各自为战，需要磨合协作边界",
+      "icon": "/static/images/AODI.JPG"
+    },
+    {
+      "code": "PGDF",
+      "name": "水系型",
+      "relation": "互补共生",
+      "desc": "你定向冲锋，它汇聚资源，相互滋养",
+      "icon": "/static/images/PGDF.JPG"
+    },
+    {
+      "code": "AGDF",
+      "name": "红树型",
+      "relation": "深度协作",
+      "desc": "共同扎根，共同产出，长期可靠",
+      "icon": "/static/images/AGDF.JPG"
+    }
+  ]
+}

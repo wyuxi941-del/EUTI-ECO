@@ -1,0 +1,30 @@
+{
+  "code": "PGDI",
+  "name": "冰川型",
+  "image": "/static/images/PGDI.JPG",
+  "quote": "我现在看起来什么都没做，但我在积累",
+  "description": "极度耐心，长期积累，方向明确但不急于展示。爆发力来自长期蓄积，一旦释放，影响深远且持久。独立运作，不依赖他人认可。",
+  "cpList": [
+    {
+      "code": "PGDF",
+      "name": "水系型",
+      "relation": "同群演化",
+      "desc": "冰川融化成河，非生物群组内部的自然转化",
+      "icon": "/static/images/PGDF.JPG"
+    },
+    {
+      "code": "AGDI",
+      "name": "竹子型",
+      "relation": "跨群共鸣",
+      "desc": "同样独立定向，只是一个在积累，一个在生长",
+      "icon": "/static/images/AGDI.JPG"
+    },
+    {
+      "code": "AORI",
+      "name": "蜂鸟型",
+      "relation": "能量互补",
+      "desc": "你缓慢蓄力，它快速燃烧，完整的能量循环",
+      "icon": "/static/images/AORI.JPG"
+    }
+  ]
+}
